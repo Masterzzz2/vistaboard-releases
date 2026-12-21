@@ -31,6 +31,8 @@
 
 ## What is Vista-Board?
 
+> **VistaBoard** turns a Raspberry Pi, a Linux mini PC or an old iPad into a calm wall display for your family: iCloud, Google and CalDAV calendars, weather, photos and – for solar homes – PV production, wallbox status and electricity prices on one screen. Everything runs locally in your home network, no cloud account needed. Write the image to an SD card, connect a screen, done in about 15 minutes. Try all features free for 30 days → [vista-board.com/en](https://www.vista-board.com/en/)
+
 Vista-Board turns a Raspberry Pi, Linux mini-PC or old display setup into an always-on information screen for the kitchen, hallway, office, workshop, waiting room, hotel room or lobby.
 
 It brings the things people check several times a day onto one shared screen:
@@ -347,3 +349,7 @@ Die Aktivierung erfolgt direkt in Vista-Board per PayPal. Eine Lizenz gilt fuer 
 <p align="center">
   Made with care in Germany · Vista-Board by Werner Goller
 </p>
+
+---
+
+<sub>Tesla, DAKboard, MagicMirror², Fronius, Tibber, Apple, iPad, iCloud, Google Calendar and Raspberry Pi are trademarks of their respective owners. Vista-Board is not affiliated with or endorsed by them.</sub>
